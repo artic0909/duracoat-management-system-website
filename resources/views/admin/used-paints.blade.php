@@ -170,24 +170,24 @@
                                                 </p>
                                             </td>
                                             <td>
-                                                <h6 class="mb-0 text-sm">{{$paint->paint->ral_code}}</h6>
+                                                <h6 class="mb-0 text-sm">{{ $paint->paint?->ral_code ?? 'N/A' }}</h6>
                                                 <p class="text-xs text-secondary mb-0">
-                                                    {{$paint->paint->paint_unique_id}}
+                                                    {{ $paint->paint?->paint_unique_id ?? 'N/A' }}
                                                 </p>
                                             </td>
                                             <td>
-                                                <p class="text-xs font-weight-bold mb-0">{{$paint->paint->brand_name}}</p>
+                                                <p class="text-xs font-weight-bold mb-0">{{ $paint->paint?->brand_name ?? 'N/A' }}</p>
                                             </td>
                                             <td class="align-middle text-start text-sm">
-                                                <span class="badge badge-sm bg-primary">{{$paint->paint->ral_code}}</span>
+                                                <span class="badge badge-sm bg-primary">{{ $paint->paint?->ral_code ?? 'N/A' }}</span>
                                             </td>
                                             <td class="align-middle text-start">
                                                 <span class="text-secondary text-xs font-weight-bold"
-                                                    style="text-transform: capitalize;">{{$paint->paint->shade_name}}</span>
+                                                    style="text-transform: capitalize;">{{ $paint->paint?->shade_name ?? 'N/A' }}</span>
                                             </td>
                                             <td class="align-middle text-start">
                                                 <span class="text-secondary text-xs font-weight-bold"
-                                                    style="text-transform: capitalize;">{{$paint->paint->finish}}</span>
+                                                    style="text-transform: capitalize;">{{ $paint->paint?->finish ?? 'N/A' }}</span>
                                             </td>
                                             <td class="align-middle text-start">
                                                 <span
